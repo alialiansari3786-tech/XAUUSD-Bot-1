@@ -1,8 +1,8 @@
 {
-  "bias": null,
-  "checkpoint": "2026-11-27T17:45:00-05:00",
+  "bias": "bullish",
+  "checkpoint": "2026-11-29T17:45:00-05:00",
   "computed_from": {
-    "m1_1h": null,
-    "m2_1h": null
+    "m1_1h": "bullish",
+    "m2_1h": "bullish"
   }
 }
