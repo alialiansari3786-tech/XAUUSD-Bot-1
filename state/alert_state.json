@@ -1,50 +1,10 @@
 [
   {
-    "method": "Method 1 (Combined)",
-    "direction": "bearish",
-    "entry": 3622.08837890625,
-    "sl": 3631.03125,
-    "tp": 3542.688232421875,
-    "timestamp": 1795548892.588069
-  },
-  {
-    "method": "Method 1 (Combined)",
-    "direction": "bearish",
-    "entry": 3519.6427001953125,
-    "sl": 3520.5428466796875,
-    "tp": 3517.8424072265625,
-    "timestamp": 1795599298.1596944
-  },
-  {
-    "method": "Method 1 (Combined)",
-    "direction": "bearish",
-    "entry": 3517.0709228515625,
-    "sl": 3538.9564034598216,
-    "tp": 3472.2708740234375,
-    "timestamp": 1795610086.6806371
-  },
-  {
     "method": "Liquidity MSNR Method",
     "direction": "bearish",
-    "entry": 3516.96875,
-    "sl": 3542.854422433036,
-    "tp": 3472.318603515625,
-    "timestamp": 1795614605.3565667
-  },
-  {
-    "method": "Method 1 (Combined)",
-    "direction": "bearish",
-    "entry": 3505.17578125,
-    "sl": 3523.6759033203125,
-    "tp": 3468.175537109375,
-    "timestamp": 1795615490.2907732
-  },
-  {
-    "method": "Method 1 (Combined)",
-    "direction": "bearish",
-    "entry": 3501.31640625,
-    "sl": 3526.216552734375,
-    "tp": 3451.51611328125,
-    "timestamp": 1795629003.2679095
+    "entry": 3611.3456298828123,
+    "sl": 3612.7856298828124,
+    "tp": 3603.345458984375,
+    "timestamp": 1796094357.2451417
   }
 ]
