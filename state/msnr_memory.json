@@ -88,5 +88,14 @@
     "first_seen": 1796140202.8190665,
     "used_count": 1,
     "last_used": 1796140202.819068
+  },
+  {
+    "timeframe": "1h",
+    "level_type": "A",
+    "direction": "support",
+    "price": 3600.22412109375,
+    "first_seen": 1796161848.4637008,
+    "used_count": 1,
+    "last_used": 1796161848.4637022
   }
 ]
