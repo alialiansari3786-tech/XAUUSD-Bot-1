@@ -178,5 +178,15 @@
     "used_count": 0,
     "last_used": null,
     "invalidated": false
+  },
+  {
+    "timeframe": "15m",
+    "direction": "bearish",
+    "top": 3604.08447265625,
+    "bottom": 3594.384521484375,
+    "first_seen": 1796179799.3877556,
+    "used_count": 0,
+    "last_used": null,
+    "invalidated": false
   }
 ]
