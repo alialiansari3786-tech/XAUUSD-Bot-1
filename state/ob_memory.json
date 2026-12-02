@@ -2,16 +2,6 @@
   {
     "timeframe": "15m",
     "direction": "bearish",
-    "top": 3788.2867431640625,
-    "bottom": 3776.8865966796875,
-    "first_seen": 1795005296.6643665,
-    "used_count": 1,
-    "last_used": 1795005297.7265387,
-    "invalidated": false
-  },
-  {
-    "timeframe": "15m",
-    "direction": "bearish",
     "top": 3765.4345703125,
     "bottom": 3755.534423828125,
     "first_seen": 1795026897.3247285,
@@ -188,5 +178,15 @@
     "used_count": 0,
     "last_used": null,
     "invalidated": true
+  },
+  {
+    "timeframe": "15m",
+    "direction": "bullish",
+    "top": 4315.2001953125,
+    "bottom": 4306.2001953125,
+    "first_seen": 1796219400.0815032,
+    "used_count": 0,
+    "last_used": null,
+    "invalidated": false
   }
 ]
