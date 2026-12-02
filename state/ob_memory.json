@@ -2,16 +2,6 @@
   {
     "timeframe": "15m",
     "direction": "bearish",
-    "top": 3848.918701171875,
-    "bottom": 3843.71875,
-    "first_seen": 1794977395.1610649,
-    "used_count": 0,
-    "last_used": null,
-    "invalidated": false
-  },
-  {
-    "timeframe": "15m",
-    "direction": "bearish",
     "top": 3788.2867431640625,
     "bottom": 3776.8865966796875,
     "first_seen": 1795005296.6643665,
@@ -187,6 +177,6 @@
     "first_seen": 1796179799.3877556,
     "used_count": 0,
     "last_used": null,
-    "invalidated": false
+    "invalidated": true
   }
 ]
