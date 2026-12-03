@@ -88,5 +88,14 @@
     "first_seen": 1796281545.6261623,
     "used_count": 1,
     "last_used": 1796281545.6261637
+  },
+  {
+    "timeframe": "1h",
+    "level_type": "V",
+    "direction": "resistance",
+    "price": 3665.3297119140625,
+    "first_seen": 1796295923.3580568,
+    "used_count": 1,
+    "last_used": 1796295923.358058
   }
 ]
