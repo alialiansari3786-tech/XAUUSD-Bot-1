@@ -1,26 +1,10 @@
 [
   {
     "method": "Liquidity MSNR Method",
-    "direction": "bullish",
-    "entry": 3634.66796875,
-    "sl": 3619.167951311384,
-    "tp": 3659.66796875,
-    "timestamp": 1796281545.625776
-  },
-  {
-    "method": "Liquidity MSNR Method",
-    "direction": "bullish",
-    "entry": 3661.3297119140625,
-    "sl": 3637.5225830078125,
-    "tp": 3699.02978515625,
-    "timestamp": 1796295923.35764
-  },
-  {
-    "method": "Liquidity MSNR Method",
-    "direction": "bullish",
-    "entry": 3697.026611328125,
-    "sl": 3675.7623116629466,
-    "tp": 3736.4764404296875,
-    "timestamp": 1796304931.2463987
+    "direction": "bearish",
+    "entry": 3753.612060546875,
+    "sl": 3764.4048897879466,
+    "tp": 3736.761962890625,
+    "timestamp": 1796645145.7924473
   }
 ]

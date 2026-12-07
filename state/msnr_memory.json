@@ -1,24 +1,6 @@
 [
   {
     "timeframe": "1h",
-    "level_type": "A",
-    "direction": "support",
-    "price": 3675.078857421875,
-    "first_seen": 1795117795.9180348,
-    "used_count": 1,
-    "last_used": 1795117795.9180357
-  },
-  {
-    "timeframe": "4h",
-    "level_type": "A",
-    "direction": "resistance",
-    "price": 3567.7828369140625,
-    "first_seen": 1795182626.9545472,
-    "used_count": 1,
-    "last_used": 1795182626.9545488
-  },
-  {
-    "timeframe": "1h",
     "level_type": "V",
     "direction": "support",
     "price": 3603.885009765625,
@@ -106,5 +88,14 @@
     "first_seen": 1796304931.2471004,
     "used_count": 1,
     "last_used": 1796304931.2471025
+  },
+  {
+    "timeframe": "4h",
+    "level_type": "A",
+    "direction": "resistance",
+    "price": 3739.7620849609375,
+    "first_seen": 1796645145.792901,
+    "used_count": 1,
+    "last_used": 1796645145.7929027
   }
 ]
