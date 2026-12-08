@@ -2,16 +2,6 @@
   {
     "timeframe": "15m",
     "direction": "bearish",
-    "top": 3589.3548583984375,
-    "bottom": 3575.9549560546875,
-    "first_seen": 1795502986.2451966,
-    "used_count": 0,
-    "last_used": null,
-    "invalidated": true
-  },
-  {
-    "timeframe": "15m",
-    "direction": "bearish",
     "top": 3622.08837890625,
     "bottom": 3604.288330078125,
     "first_seen": 1795548891.7058837,
@@ -188,5 +178,15 @@
     "used_count": 0,
     "last_used": null,
     "invalidated": true
+  },
+  {
+    "timeframe": "15m",
+    "direction": "bearish",
+    "top": 3589.719970703125,
+    "bottom": 3580.02001953125,
+    "first_seen": 1796716196.3556943,
+    "used_count": 0,
+    "last_used": null,
+    "invalidated": false
   }
 ]
