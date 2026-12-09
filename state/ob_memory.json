@@ -2,46 +2,6 @@
   {
     "timeframe": "15m",
     "direction": "bearish",
-    "top": 3622.08837890625,
-    "bottom": 3604.288330078125,
-    "first_seen": 1795548891.7058837,
-    "used_count": 1,
-    "last_used": 1795548892.5883615,
-    "invalidated": false
-  },
-  {
-    "timeframe": "15m",
-    "direction": "bearish",
-    "top": 3553.7584228515625,
-    "bottom": 3545.7584228515625,
-    "first_seen": 1795572303.9365132,
-    "used_count": 0,
-    "last_used": null,
-    "invalidated": false
-  },
-  {
-    "timeframe": "5m",
-    "direction": "bearish",
-    "top": 3849.3809814453125,
-    "bottom": 3847.6810302734375,
-    "first_seen": 1795587607.497341,
-    "used_count": 0,
-    "last_used": null,
-    "invalidated": false
-  },
-  {
-    "timeframe": "5m",
-    "direction": "bearish",
-    "top": 3822.28173828125,
-    "bottom": 3820.581787109375,
-    "first_seen": 1795596596.331918,
-    "used_count": 0,
-    "last_used": null,
-    "invalidated": false
-  },
-  {
-    "timeframe": "15m",
-    "direction": "bearish",
     "top": 3517.0709228515625,
     "bottom": 3483.2708740234375,
     "first_seen": 1795610085.5419438,
@@ -188,5 +148,15 @@
     "used_count": 0,
     "last_used": null,
     "invalidated": true
+  },
+  {
+    "timeframe": "15m",
+    "direction": "bullish",
+    "top": 4170.86474609375,
+    "bottom": 4165.36474609375,
+    "first_seen": 1796811599.979621,
+    "used_count": 0,
+    "last_used": null,
+    "invalidated": false
   }
 ]
