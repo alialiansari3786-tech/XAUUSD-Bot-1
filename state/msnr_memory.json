@@ -1,33 +1,6 @@
 [
   {
     "timeframe": "1h",
-    "level_type": "A",
-    "direction": "support",
-    "price": 3617.1455078125,
-    "first_seen": 1796094357.245591,
-    "used_count": 1,
-    "last_used": 1796094357.2455924
-  },
-  {
-    "timeframe": "1h",
-    "level_type": "A",
-    "direction": "support",
-    "price": 3635.5699462890625,
-    "first_seen": 1796140202.8190665,
-    "used_count": 1,
-    "last_used": 1796140202.819068
-  },
-  {
-    "timeframe": "1h",
-    "level_type": "A",
-    "direction": "support",
-    "price": 3600.22412109375,
-    "first_seen": 1796161848.4637008,
-    "used_count": 1,
-    "last_used": 1796161848.4637022
-  },
-  {
-    "timeframe": "1h",
     "level_type": "V",
     "direction": "support",
     "price": 3634.468017578125,
@@ -88,5 +61,14 @@
     "first_seen": 1797262500.3566954,
     "used_count": 1,
     "last_used": 1797262500.3566966
+  },
+  {
+    "timeframe": "4h",
+    "level_type": "A",
+    "direction": "support",
+    "price": 3651.5482177734375,
+    "first_seen": 1797420902.768314,
+    "used_count": 1,
+    "last_used": 1797420902.7683148
   }
 ]
