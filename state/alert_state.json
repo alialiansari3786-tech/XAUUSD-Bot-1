@@ -1,18 +1,18 @@
 [
   {
-    "method": "Liquidity MSNR Method",
+    "method": "Method 1 (Combined)",
     "direction": "bearish",
-    "entry": 3649.2982177734375,
-    "sl": 3659.6268310546875,
-    "tp": 3632.7982177734375,
-    "timestamp": 1797420902.767874
+    "entry": 3605.208984375,
+    "sl": 3611.137538364955,
+    "tp": 3566.009033203125,
+    "timestamp": 1797944713.129071
   },
   {
     "method": "Liquidity MSNR Method",
     "direction": "bearish",
-    "entry": 3640.5380859375,
-    "sl": 3653.5594482421875,
-    "tp": 3616.8382568359375,
-    "timestamp": 1797428118.7395873
+    "entry": 3578.708984375,
+    "sl": 3587.137538364955,
+    "tp": 3565.009033203125,
+    "timestamp": 1797944761.2692592
   }
 ]
