@@ -1,18 +1,10 @@
 [
   {
-    "method": "Method 1 (Combined)",
-    "direction": "bearish",
-    "entry": 3605.208984375,
-    "sl": 3611.137538364955,
-    "tp": 3566.009033203125,
-    "timestamp": 1797944713.129071
-  },
-  {
     "method": "Liquidity MSNR Method",
-    "direction": "bearish",
-    "entry": 3578.708984375,
-    "sl": 3587.137538364955,
-    "tp": 3565.009033203125,
-    "timestamp": 1797944761.2692592
+    "direction": "bullish",
+    "entry": 3599.501708984375,
+    "sl": 3589.40877859933,
+    "tp": 3615.3017578125,
+    "timestamp": 1798088760.3069427
   }
 ]
