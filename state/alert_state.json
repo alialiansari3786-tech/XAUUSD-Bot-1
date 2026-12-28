@@ -1,10 +1,10 @@
 [
   {
     "method": "Liquidity MSNR Method",
-    "direction": "bullish",
-    "entry": 3599.501708984375,
-    "sl": 3589.40877859933,
-    "tp": 3615.3017578125,
-    "timestamp": 1798088760.3069427
+    "direction": "bearish",
+    "entry": 3588.0458984375,
+    "sl": 3596.588710239955,
+    "tp": 3574.5457763671875,
+    "timestamp": 1798457710.8431313
   }
 ]
