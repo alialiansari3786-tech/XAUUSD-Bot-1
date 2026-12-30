@@ -68,5 +68,15 @@
     "used_count": 0,
     "last_used": null,
     "invalidated": false
+  },
+  {
+    "timeframe": "15m",
+    "direction": "bullish",
+    "top": 4139.0,
+    "bottom": 4129.5,
+    "first_seen": 1798644003.5950868,
+    "used_count": 0,
+    "last_used": null,
+    "invalidated": false
   }
 ]
